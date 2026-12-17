@@ -1,0 +1,46 @@
+{
+    "users": [
+        {
+            "user_id": 1,
+            "name": "Evans",
+            "email": "evans@example.com"
+        },
+        {
+            "user_id": 2,
+            "name": "Collo Mutai",
+            "email": "collo@example.com"
+        }
+    ],
+    "projects": [
+        {
+            "project_id": 1,
+            "title": "Professional Website Development",
+            "description": "Build a Python project tracker",
+            "due_date": "2027-01-30",
+            "owner_id": 1
+        },
+        {
+            "project_id": 2,
+            "title": "Website Development",
+            "description": "Develop a professional business website",
+            "due_date": "2027-02-15",
+            "owner_id": 1
+        }
+    ],
+    "tasks": [
+        {
+            "task_id": 1,
+            "title": "Implement JSON storage",
+            "status": "Completed",
+            "assigned_to": 1,
+            "project_id": 1
+        },
+        {
+            "task_id": 2,
+            "title": "Build Homepage",
+            "status": "Pending",
+            "assigned_to": 1,
+            "project_id": 1
+        }
+    ]
+}
